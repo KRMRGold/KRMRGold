@@ -12,4 +12,6 @@ I build branching, playable tools: software where you can explore alternatives w
 
 **How I build:** almost everything here was made primarily through browser LLM chats connected to GitHub. That workflow is free, and I have not spent any money building any of these projects. It also explains the commit graph: building this way means lots of small, fast iterations pushed through GitHub, with tests and deployment handled there too. The constraint shaped the tools, including MetaModules, which exists to keep that process consistent.
 
+**Collaboration:** I have more ideas than build hours, and I'm open to building with people. If one of these projects or ideas sparks something, you can fork it and run with it (check each repo's license), or open an issue on the repo if you want to build it together. Game ideas especially: if you build one, credit Kiera Moon and show me what you made. That counts as collaboration too.
+
 More projects, writing, and experiments live at [**kieramoon.com**](https://www.kieramoon.com/).
