@@ -10,4 +10,6 @@ I build branching, playable tools: software where you can explore alternatives w
 - [**RepoGuard**](https://github.com/KRMRGold/RepoGuard): a local-first scanner for secrets and private data hiding in a repository and its history, built to avoid false positives. Ships as a GitHub Action too.
 - [**MetaModules**](https://github.com/KRMRGold/MetaModules): the modular instruction framework that grew out of that need: discover the right guidance for a task, load it selectively, and verify the work against evidence.
 
+**How I build:** almost everything here was made primarily through browser LLM chats connected to GitHub. That workflow is free, and I have not spent any money building any of these projects. It also explains the commit graph: building this way means lots of small, fast iterations pushed through GitHub, with tests and deployment handled there too. The constraint shaped the tools, including MetaModules, which exists to keep that process consistent.
+
 More projects, writing, and experiments live at [**kieramoon.com**](https://www.kieramoon.com/).
