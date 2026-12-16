@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Kiera Moon
 
-<!--
-**KRMRGold/KRMRGold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build branching, playable tools: software where you can explore alternatives without losing the path you came from. Most of the code is AI-generated; I direct the design, requirements, testing, and iterative refinement, and I verify what ships.
 
-Here are some ideas to get you started:
+**Start here**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**SoundThing**](https://github.com/KRMRGold/SoundThing): a browser multilooper and spatial-canvas sampler. Arrange sounds like instruments on a desk, loop and edit them independently, no timeline required.
+- [**Chess the Infinity**](https://github.com/KRMRGold/Chess-The-Infinity): branching chess where every node in the move tree is a playable board. [Play it on my site](https://www.kieramoon.com/projects/chessinfinity/). This is where I cut my teeth building stuff with AI and improving my workflows, and it is where MetaModules was born, out of needing the assistant to stay consistent and stop hallucinating.
+- [**F-2 File Finder**](https://github.com/KRMRGold/F-2-File-Finder): a Windows file explorer I use consistently. Expandable trees and Miller columns keep parent folders visible as you navigate deeper, so you never lose your place. Its built-in Git tools handle batch pulls and pushes across repos, and it also includes a text editor plus image, MP3, and MP4 viewers.
+- [**RepoGuard**](https://github.com/KRMRGold/RepoGuard): a local-first scanner for secrets and private data hiding in a repository and its history, built to avoid false positives. Ships as a GitHub Action too.
+- [**MetaModules**](https://github.com/KRMRGold/MetaModules): the modular instruction framework that grew out of that need: discover the right guidance for a task, load it selectively, and verify the work against evidence.
+
+More projects, writing, and experiments live at [**kieramoon.com**](https://www.kieramoon.com/).
