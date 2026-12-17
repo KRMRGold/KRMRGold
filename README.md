@@ -20,6 +20,6 @@ I build branching, playable tools: software where you can explore alternatives w
 - **MIT** for reusable tools and technical frameworks, including MetaModules, UniAppInspector, and RepoGuard.
 - **CC BY 4.0** for research and ideas, including [Working Anarchy](https://github.com/KRMRGold/working-anarchy) and [Human Interface Computing](https://github.com/KRMRGold/Human-Interface-Computing).
 
-I am sympathetic to piracy as a response to barriers to access. Building with AI also makes me conscious of how much creative and technical work draws on the collective knowledge of others, often without their explicit consent. I don't want to pretend my work exists independently of that commons. These are personal values, not a blanket grant of permission: each repository's license governs its use, and third-party rights remain separate.
+Building with AI also makes me conscious of how much creative and technical work draws on the collective knowledge of others, often without their explicit consent. I don't want to pretend my work exists independently of that commons. These are personal values, not a blanket grant of permission: each repository's license governs its use, and third-party rights remain separate.
 
 More projects, writing, and experiments live at [**kieramoon.com**](https://www.kieramoon.com/).
