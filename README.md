@@ -14,4 +14,8 @@ I build branching, playable tools: software where you can explore alternatives w
 
 **Collaboration:** I have more ideas than build hours, and I'm open to building with people. If one of these projects or ideas sparks something, you can fork it and run with it (check each repo's license), or open an issue on the repo if you want to build it together. Game ideas especially: if you build one, credit Kiera Moon and show me what you made. That counts as collaboration too.
 
+**Freedom and licensing:** I value freedom above all else. I believe people should be able to access, study, modify, share, and create with software. I sympathize with the GNU free software philosophy and prefer open-source licensing wherever practical. Where I use more restrictive, source-available licenses, my intention is to limit corporate appropriation and commercial exploitation of the software itself, not to prevent individuals from learning, creating, collaborating, or benefiting from their work.
+
+I am sympathetic to piracy as a response to barriers to access. Building with AI also makes me conscious of how much creative and technical work draws on the collective knowledge of others, often without their explicit consent. I don't want to pretend my work exists independently of that commons. These are personal values, not a blanket grant of permission: each repository's license governs its use, and third-party rights remain separate.
+
 More projects, writing, and experiments live at [**kieramoon.com**](https://www.kieramoon.com/).
