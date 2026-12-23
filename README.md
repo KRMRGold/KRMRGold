@@ -12,7 +12,7 @@ I build branching, playable tools: software where you can explore alternatives w
 
 **How I build:** almost everything here was made primarily through browser LLM chats connected to GitHub. That workflow is free, and I have not spent any money building any of these projects. It also explains the commit graph: building this way means lots of small, fast iterations pushed through GitHub, with tests and deployment handled there too. The constraint shaped the tools, including MetaModules, which exists to keep that process consistent.
 
-**Collaboration:** I have more ideas than build hours, and I'm open to building with people. If one of these projects or ideas sparks something, you can fork it and run with it (check each repo's license), or open an issue on the repo if you want to build it together. Game ideas especially: if you build one, credit Kiera Moon and show me what you made. That counts as collaboration too.
+**Collaboration:** I'm open to building with people. If one of these projects or ideas sparks something, feel free to fork it and run with it (check each repo's license), or open an issue if you want to build it together.
 
 **Freedom and licensing:** I want the way I release my work to reflect the world I want to live in. I value the freedom to use, study, modify, share, and create with software. I support the [GNU free software philosophy](https://www.gnu.org/philosophy/free-sw.html): freedom does not mean noncommercial, and people should be able to earn a living from free software without taking those freedoms away from others.
 
