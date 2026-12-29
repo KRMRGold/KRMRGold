@@ -12,7 +12,7 @@ I build branching, playable tools — stuff where you can try a different path w
 
 **How I build:** almost all of this was made through browser LLM chats connected to GitHub, mostly because it's free — I haven't spent money building any of these projects. That's why there are so many small commits. GitHub handles the tests and hosting, and the limits of building this way shaped a lot of the tools themselves.
 
-**Collaboration:** I'm open to building with people. If an idea here sparks something, fork it and run with it (check the repo's license), or open an issue if you want to build it together. Credit matters to me, especially if something ever makes real money.
+**Collaboration:** I'm open to building with people. If an idea here sparks something, fork it and run with it (check the repo's license), or open an issue if you want to build it together.
 
 **Licensing:** I want how I release my work to reflect the world I want to live in — people should be free to use, study, change, and share software, and to make a living from it without taking that freedom away from everyone else. That's why I like the [GNU free software philosophy](https://www.gnu.org/philosophy/free-sw.html).
 
