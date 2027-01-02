@@ -1,6 +1,6 @@
 # Hi, I'm Kiera Moon
 
-I build branching, playable tools — stuff where you can try a different path without losing the one you came from. Most of the code is AI-generated. I come up with the ideas, steer the design, test things, and keep pushing on them until they feel right.
+I build branching, playable tools — stuff where you can try a different path without losing the one you came from. Most(all) of the code is AI-generated. I come up with the ideas, steer the design, test things, and keep pushing on them until they feel right.
 
 **Start here**
 
